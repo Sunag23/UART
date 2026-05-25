@@ -1,0 +1,1 @@
+[UART_VERIFICATION_PLAN](https://docs.google.com/spreadsheets/d/196VJA1dAYQgjv8oLduM2rQLcW-0TZIqS/edit?usp=drive_link&ouid=107859720970887020089&rtpof=true&sd=true)
